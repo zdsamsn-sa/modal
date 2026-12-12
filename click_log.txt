@@ -1,1 +1,1 @@
-最后一次部署: 2026-12-11 09:04:19 UTC | 区域: us-east | URL: https://zdsamsnn--proxy-app-web-server.modal.run
+最后一次部署: 2026-12-12 09:18:45 UTC | 区域: us-east | URL: https://zdsamsnn--proxy-app-web-server.modal.run
